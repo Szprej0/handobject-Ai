@@ -23,3 +23,6 @@ Wyjście: esc w oknie podglądu.
 Ustawienia
 
 Na górze hand_object.py: MODEL`(inny model Ollamy, np. `gemma3:4b`), `CAM`(numer kamery),`INTERVAL` (odstęp między zapytaniami w sekundach).
+
+
+Wykonanie AlanF 4TA
